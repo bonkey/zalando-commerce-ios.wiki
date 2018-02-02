@@ -2,7 +2,7 @@
 
 You will get a good overview how the `ZalandoCommerceUI` framework is configured and used, and it is always up to date code.
 
-[[https://github.com/zalando-incubator/zalando-commerce-ios/blob/master/wiki/integration/demo-app.png]]
+[[https://github.com/bonkey/zalando-commerce-ios/blob/master/wiki/integration/demo-app.png]]
 
 The app uses 2 schemes:
 
