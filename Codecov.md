@@ -21,10 +21,10 @@ Does not need a private token for a public repository.
 * [[Travis CI]]
 * [[Calypso script]]
 * [[Merge status checks]]
-* [Reports at codecov.io](https://codecov.io/gh/zalando-incubator/zalando-commerce-ios)
+* [Reports at codecov.io](https://codecov.io/gh/bonkey/zalando-commerce-ios)
 
 ### Codecov documentation
 
 * [Codecov example Swift project](https://github.com/codecov/example-swift)
-* `.codecov.yml` format: [interactive](https://codecov.io/gh/zalando-incubator/zalando-commerce-ios/settings/yaml), [docs](https://docs.codecov.io/docs/codecov-yaml)
+* `.codecov.yml` format: [interactive](https://codecov.io/gh/bonkey/zalando-commerce-ios/settings/yaml), [docs](https://docs.codecov.io/docs/codecov-yaml)
 * [Codecov bash uploader](https://github.com/codecov/codecov-bash)

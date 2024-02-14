@@ -29,7 +29,7 @@ To simplify [Travis's configuration file](../blob/master/.travis.yml), all the s
 Each build creates separated build environment, installs required toolset
 and clones specific commit from the repository.
 
-[Travis Settings](https://travis-ci.org/zalando-incubator/zalando-commerce-ios/settings)
+[Travis Settings](https://travis-ci.org/bonkey/zalando-commerce-ios/settings)
 
 Additionally it:
 
@@ -94,7 +94,7 @@ deploy:
     secure: [edited] # 3
   file: ZalandoCommerceSDK.framework.zip #4
   on:
-    repo: zalando-incubator/zalando-commerce-ios
+    repo: bonkey/zalando-commerce-ios
     tags: true # 5
 ```
 
@@ -115,8 +115,8 @@ In Zalando Commenrce only the following are used:
 
 1. `encrypt` - to encrypt values in `.travis.yml`
 1. `lint` - to validate `.travis.yml` file before commit
-1. `env` - to set environment values (possible [online](https://travis-ci.org/zalando-incubator/zalando-commerce-ios/settings))
-1. `cache` - to manage caches  (possible [online](https://travis-ci.org/zalando-incubator/zalando-commerce-ios/caches))
+1. `env` - to set environment values (possible [online](https://travis-ci.org/bonkey/zalando-commerce-ios/settings))
+1. `cache` - to manage caches  (possible [online](https://travis-ci.org/bonkey/zalando-commerce-ios/caches))
 
 ## Merge check integration
 

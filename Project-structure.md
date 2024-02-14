@@ -1,6 +1,6 @@
 ## Zalando Commerce iOS SDK Structure
 
-[[https://github.com/zalando-incubator/zalando-commerce-ios/blob/master/wiki/integration/project-structure.png]]
+[[https://github.com/bonkey/zalando-commerce-ios/blob/master/wiki/integration/project-structure.png]]
 
 ### ZalandoCommerceAPI
 
@@ -25,5 +25,5 @@ every [[release|Release-process#update-public-documentation]].
 
 Current documentation is available here:
 
-    * [ZalandoCommerceAPI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-sdk/)
-    * [ZalandoCommerceUI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-ui/)
+    * [ZalandoCommerceAPI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-sdk/)
+    * [ZalandoCommerceUI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-ui/)

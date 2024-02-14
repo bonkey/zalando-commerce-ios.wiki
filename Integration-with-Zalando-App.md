@@ -1,4 +1,4 @@
-_(Taken from [#122](https://github.com/zalando-incubator/zalando-commerce-ios/issues/122))_
+_(Taken from [#122](https://github.com/bonkey/zalando-commerce-ios/issues/122))_
 
 Current state of findings:
 

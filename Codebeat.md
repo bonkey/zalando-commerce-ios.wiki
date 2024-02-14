@@ -13,5 +13,5 @@ locally [mute the issues](https://hub.codebeat.co/docs/muting-individual-issues)
 
 * [[Merge status checks]]
 * [Codebeat settings](https://hub.codebeat.co/docs/metrics-customization)
-* [Codebeat public project](https://codebeat.co/projects/github-com-zalando-incubator-zalando-commerce-ios-master) - reports for open-source
+* [Codebeat public project](https://codebeat.co/projects/github-com-bonkey-zalando-commerce-ios-master) - reports for open-source
 * [Codebeat private project](https://codebeat.co/a/zalando-se/projects/atlas-ios-master) - PR checks configuration

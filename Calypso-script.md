@@ -34,7 +34,7 @@ Couple of tasks (especially for release) communicate with GitHub API, so you nee
 #### GitHub
 
 ```bash
-export GITHUB_OWNER=zalando-incubator
+export GITHUB_OWNER=bonkey
 export GITHUB_REPO=zalando-commerce-ios
 export GITHUB_OAUTH_TOKEN=[YOUR_OWN_TOKEN]
 ```
@@ -43,7 +43,7 @@ export GITHUB_OAUTH_TOKEN=[YOUR_OWN_TOKEN]
 
 #### Build related
 
-The following variables are read in build scripts, and could be used ad-hoc, on [Travis](https://travis-ci.org/zalando-incubator/zalando-commerce-ios/settings), or other CIs:
+The following variables are read in build scripts, and could be used ad-hoc, on [Travis](https://travis-ci.org/bonkey/zalando-commerce-ios/settings), or other CIs:
 
 * `ZC_SKIP_XCPRETTY=[true|false]` – turns off/on `xcpretty` formatting of `xcodebuild` command (default is unset – so it uses `xcpretty`)
 * `ZC_SKIP_SWIFT_LINT=[true|false]`  – turns off/on `swiftlint` during build phase (default is unset – so it uses `swiftlint`)
@@ -74,7 +74,7 @@ step to create archive uploaded to in GitHub's Release in `deploy` step
 
 #### codecov
 
-* **upload** - Uploads code coverage reports to [codecov.io](https://codecov.io/gh/zalando-incubator/zalando-commerce-ios).
+* **upload** - Uploads code coverage reports to [codecov.io](https://codecov.io/gh/bonkey/zalando-commerce-ios).
 Used in [`.travis.yml`](../blob/master/.travis.yml) `after_script` step.
 
 #### xcodebuild
@@ -130,7 +130,7 @@ _Commands used during [[Release process]] (more explanations there)._
 
 #### docs
 
-_Operations related to [API code documentation](https://zalando-incubator.github.io/zalando-commerce-ios/)_
+_Operations related to [API code documentation](https://bonkey.github.io/zalando-commerce-ios/)_
 
 * **generate** – Builds documentation
 * **publish** – Runs `generate`, commits and pushes  `docs` folder into repository

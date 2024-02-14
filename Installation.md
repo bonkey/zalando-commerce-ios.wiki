@@ -34,12 +34,12 @@ end
 
 1. Add Zalando Commerce SDK to your `Cartfile.private`:
   ```
-  github "zalando-incubator/zalando-commerce-ios"
+  github "bonkey/zalando-commerce-ios"
   ```
 1. Run `carthage bootstrap`
 1. From your `Carthage/Build/iOS/` directory, add `ZalandoCommerceAPI` (and optionally `ZalandoCommerceUI`) to your "Embedded Binaries":
 
-[[https://github.com/zalando-incubator/zalando-commerce-ios/blob/master/wiki/integration/carthage-embed.png]]
+[[https://github.com/bonkey/zalando-commerce-ios/blob/master/wiki/integration/carthage-embed.png]]
 
 # Manual
 
@@ -56,4 +56,4 @@ You can either add source code to your project, or link pre-compiled binaries.
 
 1. Download latest binary from [Releases](../releases)
 1. Add `ZalandoCommerceAPI.framework` and `ZalandoCommerceUI.framework` to **Embedded Binaries** like in Carthage setup:
-[[https://github.com/zalando-incubator/zalando-commerce-ios/blob/master/wiki/integration/carthage-embed.png]]
+[[https://github.com/bonkey/zalando-commerce-ios/blob/master/wiki/integration/carthage-embed.png]]

@@ -23,7 +23,7 @@ To check latest `HEAD` branch you can use:
 
 ```bash
 
-pod try https://github.com/zalando-incubator/zalando-commerce-ios.git --podspec_name=ZalandoCommerceUI
+pod try https://github.com/bonkey/zalando-commerce-ios.git --podspec_name=ZalandoCommerceUI
 ```
 
 ### Manual
@@ -31,7 +31,7 @@ pod try https://github.com/zalando-incubator/zalando-commerce-ios.git --podspec_
 
 ```bash
 git clone --depth 1 --single-branch \
-  https://github.com/zalando-incubator/zalando-commerce-ios.git \
+  https://github.com/bonkey/zalando-commerce-ios.git \
   zalando-commerce-ios-demo && cd $_
 open Sources/ZalandoCommerceSDK.xcworkspace
 ```

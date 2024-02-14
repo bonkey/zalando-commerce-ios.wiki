@@ -1,4 +1,4 @@
-_(Taken from [#534](https://github.com/zalando-incubator/zalando-commerce-ios/issues/534))_
+_(Taken from [#534](https://github.com/bonkey/zalando-commerce-ios/issues/534))_
 
 Most of the work is done on the backend side
 

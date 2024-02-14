@@ -1,4 +1,4 @@
-**NOTE**: Please refer to [instructions in API documentation](https://zalando-incubator.github.io/checkoutapi-docs/#how-to-get-access-to-our-components) if you want to get production access to the components.
+**NOTE**: Please refer to [instructions in API documentation](https://bonkey.github.io/checkoutapi-docs/#how-to-get-access-to-our-components) if you want to get production access to the components.
 
 # Configuration
 
@@ -6,8 +6,8 @@ Patterns and configuration options for `ZalandoCommerceAPI` and its sibling `Zal
 
 For details, please refer to code documentation.
 
-- [ZalandoCommerceAPI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-api/)
-- [ZalandoCommerceUI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-ui/)
+- [ZalandoCommerceAPI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-api/)
+- [ZalandoCommerceUI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-ui/)
 
 ## via code
 
@@ -89,4 +89,4 @@ Example:
     <string>Saving the order details image in your photos app</string>
 ```
 
-[[https://github.com/zalando-incubator/zalando-commerce-ios/blob/master/wiki/integration/save-order-details.png]]
+[[https://github.com/bonkey/zalando-commerce-ios/blob/master/wiki/integration/save-order-details.png]]

@@ -4,7 +4,7 @@ To start coding and compiling run:
 
 ```bash
 brew install swiftlint
-git clone git@github.com:zalando-incubator/zalando-commerce-ios.git zalando-commerce-ios && cd $_
+git clone git@github.com:bonkey/zalando-commerce-ios.git zalando-commerce-ios && cd $_
 bundle install
 open Sources/ZalandoCommerceSDK.xcworkspace
 ```

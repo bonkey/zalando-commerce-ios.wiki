@@ -1,7 +1,7 @@
 Project documentation consists of 2 parts:
 
-1. [Home page](https://zalando-incubator.github.io/zalando-commerce-ios/)
-1. API documentation for [ZalandoCommerceAPI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-sdk/) and [ZalandoCommerceUI](https://zalando-incubator.github.io/zalando-commerce-ios/zalando-commerce-ui/) frameworks.
+1. [Home page](https://bonkey.github.io/zalando-commerce-ios/)
+1. API documentation for [ZalandoCommerceAPI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-sdk/) and [ZalandoCommerceUI](https://bonkey.github.io/zalando-commerce-ios/zalando-commerce-ui/) frameworks.
 
 ## GitHub Pages
 

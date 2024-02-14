@@ -61,7 +61,7 @@ rm -rf Cartfile.private
 
 ### Automated build from tags
 
-All [releases of the project frameworks](https://github.com/zalando-incubator/zalando-commerce-ios/releases)
+All [releases of the project frameworks](https://github.com/bonkey/zalando-commerce-ios/releases)
 get links to demo app.
 
 It's possible, because Buddybuild can automatically

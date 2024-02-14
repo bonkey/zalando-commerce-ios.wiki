@@ -1,4 +1,4 @@
-_(Taken from [#533](https://github.com/zalando-incubator/zalando-commerce-ios/issues/533) and redacted a little)_
+_(Taken from [#533](https://github.com/bonkey/zalando-commerce-ios/issues/533) and redacted a little)_
 
 I have read through Apple Pay integration and found that there are no ways to get the addresses without displaying the Apple Pay sheet.
 
